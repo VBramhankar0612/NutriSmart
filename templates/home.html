@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NutriSmart - AI Diet Planner</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+    :root {
+        --primary: #c33764;
+        --secondary: #1d2671;
+        --dark: #0f1338;
+        --accent: #00c9ff;
+    }
+    
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: var(--dark);
+        color: white;
+        min-height: 100vh;
+        overflow-x: hidden;
+    }
+
+    /* Navbar */
+    .navbar {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: rgba(15, 19, 56, 0.8);
+        backdrop-filter: blur(20px);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 50px;
+        z-index: 1000;
+        box-sizing: border-box;
+        border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    .navbar .logo {
+        color: white;
+        font-size: 1.5rem;
+        font-weight: 800;
+        font-family: 'Outfit', sans-serif;
+        text-decoration: none;
+    }
+    .navbar .logo i { color: var(--accent); margin-right: 5px; }
+    .navbar .nav-links {
+        list-style: none; display: flex; gap: 30px; margin: 0; padding: 0;
+    }
+    .navbar .nav-links a {
+        color: #ddd; text-decoration: none; font-weight: 500; transition: 0.3s;
+    }
+    .navbar .nav-links a:hover { color: var(--accent); }
+
+    /* Hero */
+    .hero {
+        padding: 180px 20px 100px;
+        text-align: center;
+        background: radial-gradient(circle at top right, rgba(195,55,100,0.2), transparent 40%),
+                    radial-gradient(circle at bottom left, rgba(0,201,255,0.1), transparent 40%);
+    }
+    .hero h1 {
+        font-family: 'Outfit', sans-serif;
+        font-size: 5rem;
+        font-weight: 800;
+        margin: 0 0 20px 0;
+        background: linear-gradient(90deg, #fff, #92fe9d);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    .hero p {
+        font-size: 1.2rem;
+        color: #bbb;
+        max-width: 600px;
+        margin: 0 auto 40px;
+        line-height: 1.6;
+    }
+    .btn-primary {
+        display: inline-block;
+        padding: 18px 50px;
+        background: linear-gradient(90deg, #00c9ff, #92fe9d);
+        color: #000;
+        font-size: 1.1rem;
+        font-weight: 700;
+        border-radius: 50px;
+        text-decoration: none;
+        box-shadow: 0 10px 30px rgba(0, 201, 255, 0.3);
+        transition: 0.3s;
+    }
+    .btn-primary:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 40px rgba(0, 201, 255, 0.5);
+    }
+
+    /* Features */
+    .features {
+        padding: 80px 50px;
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        flex-wrap: wrap;
+        background: rgba(255,255,255,0.02);
+    }
+    .feature-card {
+        background: rgba(255,255,255,0.03);
+        border: 1px solid rgba(255,255,255,0.05);
+        padding: 40px;
+        border-radius: 20px;
+        max-width: 300px;
+        transition: 0.3s;
+    }
+    .feature-card:hover {
+        transform: translateY(-10px);
+        background: rgba(255,255,255,0.05);
+    }
+    .feature-card i {
+        font-size: 2.5rem;
+        color: var(--primary);
+        margin-bottom: 20px;
+    }
+    .feature-card h3 { font-family: 'Outfit', sans-serif; font-size: 1.5rem; margin-top: 0;}
+    .feature-card p { color: #aaa; font-size: 0.95rem; line-height: 1.5;}
+
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="/" class="logo"><i class="fa-solid fa-leaf"></i> NutriSmart</a>
+    <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/bmi">BMI Calculator</a></li>
+        <li><a href="/planner">Diet Planner</a></li>
+        <li><a href="/custom">Custom Calories</a></li>
+        <li><a href="/database">Food DB</a></li>
+        <li><a href="/my_plans">My Plans</a></li>
+        <li><a href="/tracker">Tracker</a></li>
+        <li><a href="/about">About Us</a></li>
+        <li><a href="/logout">Logout</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>The Ultimate<br>Diet Protocol</h1>
+    <p>We leverage mathematically proven Knapsack Algorithms to optimize your nutritional intake securely. Perfect macros, perfectly timed, scientifically designed for your body.</p>
+    <a href="/planner" class="btn-primary">Build My Protocol <i class="fa-solid fa-arrow-right" style="margin-left:8px;"></i></a>
+</section>
+
+<section class="features">
+    <div class="feature-card">
+        <i class="fa-solid fa-brain"></i>
+        <h3>AI-Driven</h3>
+        <p>Mathematical calculations map your exact required calories to fractional limits instantly.</p>
+    </div>
+    <div class="feature-card">
+        <i class="fa-solid fa-fire"></i>
+        <h3>Macro Focused</h3>
+        <p>Perfectly balanced proteins tailored towards maintaining or dropping weight rapidly but safely.</p>
+    </div>
+    <div class="feature-card">
+        <i class="fa-solid fa-mobile-screen"></i>
+        <h3>Interactive</h3>
+        <p>Use your generated protocol dashboard as your daily life companion tracking sheet.</p>
+    </div>
+</section>
+
+</body>
+</html>

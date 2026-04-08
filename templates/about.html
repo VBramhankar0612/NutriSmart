@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smart Diet Plan - About</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+    :root {
+        --primary: #c33764;
+        --secondary: #1d2671;
+    }
+    
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, var(--secondary), var(--primary));
+        color: white;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* Navbar Styles */
+    .navbar {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(15px);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 50px;
+        z-index: 1000;
+        box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+        box-sizing: border-box;
+    }
+    .navbar .logo {
+        color: white;
+        font-size: 1.5rem;
+        font-weight: bold;
+        text-decoration: none;
+    }
+    .navbar .nav-links {
+        list-style: none;
+        display: flex;
+        gap: 30px;
+        margin: 0;
+        padding: 0;
+    }
+    .navbar .nav-links a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        transition: 0.3s;
+        font-size: 1.1rem;
+    }
+    .navbar .nav-links a:hover {
+        color: #92fe9d;
+    }
+
+    .about-card {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(20px);
+        padding: 50px;
+        border-radius: 20px;
+        max-width: 700px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        text-align: center;
+        margin-top: 80px;
+    }
+
+    .about-card h2 {
+        font-size: 2.5rem;
+        margin-top: 0;
+    }
+
+    .about-card p {
+        font-size: 1.1rem;
+        line-height: 1.8;
+        opacity: 0.9;
+        margin-bottom: 20px;
+    }
+
+    .tech-stack {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 30px;
+    }
+
+    .tech-badge {
+        background: rgba(0,0,0,0.3);
+        padding: 8px 15px;
+        border-radius: 20px;
+        font-size: 0.9rem;
+        font-weight: 600;
+    }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="/" class="logo">🥗 NutriSmart</a>
+    <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/bmi">BMI Calculator</a></li>
+        <li><a href="/planner">Diet Planner</a></li>
+        <li><a href="/custom">Custom Calories</a></li>
+        <li><a href="/database">Food DB</a></li>
+        <li><a href="/my_plans">My Plans</a></li>
+        <li><a href="/tracker">Tracker</a></li>
+        <li><a href="/about">About Us</a></li>
+        <li><a href="/logout">Logout</a></li>
+    </ul>
+</nav>
+
+<div class="about-card">
+    <h2>About NutriSmart</h2>
+    <p>NutriSmart is a project built to demonstrate Algorithmic Knapsack theory applied to the real-world problem of dietary planning. We combine the classic Fractional and 0/1 Knapsack algorithms written in C, connected robustly to a modern Python web backbone.</p>
+    
+    <div class="tech-stack">
+        <span class="tech-badge">C Data Structures</span>
+        <span class="tech-badge">Python Flask</span>
+        <span class="tech-badge">Vanilla CSS</span>
+    </div>
+</div>
+
+</body>
+</html>
